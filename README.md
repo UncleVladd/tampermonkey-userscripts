@@ -10,6 +10,12 @@ Adds **Select current view** and **Clear selection** buttons to the ChatGPT Libr
 
 See the [ChatGPT scripts README](chatgpt/README.md) and the [script documentation](chatgpt/library-select-all/README.md).
 
+### GPT Link Cleaner
+
+Removes `utm_*` tracking parameters from links opened or copied in ChatGPT and suppresses referrers on external links.
+
+See the [script documentation](chatgpt/gpt-link-cleaner/README.md).
+
 ## Installation
 
 1. Install the [Tampermonkey browser extension](https://www.tampermonkey.net/).
